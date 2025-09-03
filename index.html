@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warung Ibu Cucun</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #f7e7ce, #ffe5b4);
+        color: #333;
+      }
+
+      header {
+        background-color: #b22222;
+        padding: 15px 20px;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      header h1 {
+        margin: 0;
+      }
+
+      nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .hero {
+        background: url("https://source.unsplash.com/1200x500/?indonesian-food")
+          center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 100px 20px;
+      }
+
+      .hero h2 {
+        font-size: 40px;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+      }
+
+      .menu {
+        padding: 50px 20px;
+        text-align: center;
+      }
+
+      .menu h2 {
+        color: #b22222;
+        margin-bottom: 30px;
+      }
+
+      .menu-items {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .menu-item {
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        width: 200px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s;
+      }
+
+      .menu-item:hover {
+        transform: scale(1.05);
+      }
+
+      .menu-item img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .about {
+        background: #fff5e1;
+        padding: 50px 20px;
+        text-align: center;
+      }
+
+      .about img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 20px;
+        border: 4px solid #b22222;
+      }
+
+      footer {
+        background: #b22222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Warung Ibu Cucun</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Tentang</a>
+        <a href="#">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Melestarikan Cita Rasa Kuliner Nusantara</h2>
+      <p>Masakan rumahan khas Warung Ibu Cucun 🍴</p>
+    </section>
+
+    <section class="menu">
+      <h2>Menu Favorit</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <img
+            src="https://source.unsplash.com/200x150/?fried-chicken"
+            alt="Ayam Goreng"
+          />
+          <h3>Ayam Goreng</h3>
+          <p>Rp 20.000</p>
+        </div>
+        <div class="menu-item">
+          <img
+            src="https://source.unsplash.com/200x150/?soup"
+            alt="Soto Ayam"
+          />
+          <h3>Soto Ayam</h3>
+          <p>Rp 18.000</p>
+        </div>
+        <div class="menu-item">
+          <img
+            src="https://source.unsplash.com/200x150/?rice"
+            alt="Nasi Uduk"
+          />
+          <h3>Nasi Uduk</h3>
+          <p>Rp 15.000</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Tentang Kami</h2>
+      <img src="warungcucun/img/fadiljpg.jpg" alt="Foto Pemilik" />
+      <p>
+        Warung Ibu Cucun berdiri untuk menghadirkan cita rasa masakan nusantara
+        yang autentik. Dengan suasana hangat dan masakan rumahan, kami siap
+        melayani Anda.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 Warung Ibu Cucun | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
